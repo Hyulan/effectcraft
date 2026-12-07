@@ -14,3 +14,4 @@ LXGWWenKai-Medium.ttf    | LXGWWenKai-OFL.txt
 MaShanZheng-Regular.ttf  | MaShanZheng-OFL.txt
 SmileySans-Oblique.ttf   | SmileySans-OFL.txt
 ZCOOLKuaiLe-Regular.ttf  | ZCOOLKuaiLe-OFL.txt
+HongLeiXiaoZhiTiaoQingChunTi.ttf | LXGWWenKai-OFL.txt
